@@ -1,0 +1,8 @@
+services:
+  syncwave:
+    image: syncwave/syncwave
+    container_name: syncwave
+    ports:
+      - '8080:8080'
+    volumes:
+      - ./syncwave-data:/data

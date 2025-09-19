@@ -1,0 +1,30 @@
+{
+  "name": "Syncwave",
+  "package": "xyz.mxue.app.syncwave",
+  "description": "实时且简单的看板",
+  "homepage": "https://github.com/syncwavedev/syncwave",
+  "author": "syncwavedev",
+  "app_features": [],
+  "subdomain": "syncwave",
+  "version": "0.0.1",
+  "iconPath": "icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "syncwave_8080_8080": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_syncwave_syncwave": {
+    "originalImage": "syncwave/syncwave",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/syncwave/syncwave:28148ffac0c82ccc",
+    "timestamp": "2025-09-19T15:24:08.834Z"
+  },
+  "syncwave_volume_/data_action": "emptyDir",
+  "syncwave_volume_/data_location": "app_data"
+}
